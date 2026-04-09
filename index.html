@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechSoft – Smart Software Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">🔷 TechSoft</div>
+      <button class="hamburger" id="hamburger">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <h1>Smart Software for <span class="blue">Modern Teams</span></h1>
+      <p>TechSoft helps your business manage tasks, track progress, and collaborate — all in one simple platform. No complexity, just results.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-blue">Get Started Free</a>
+        <a href="#" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section-title">Why Choose TechSoft?</h2>
+      <p class="section-sub">Everything your team needs to stay productive and organised.</p>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">📋</div>
+          <h3>Task Management</h3>
+          <p>Create, assign, and track tasks easily. Keep your whole team on the same page.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📊</div>
+          <h3>Progress Tracking</h3>
+          <p>Visual dashboards show you exactly where projects stand at a glance.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔔</div>
+          <h3>Smart Alerts</h3>
+          <p>Get notified about deadlines and updates so nothing slips through the cracks.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔒</div>
+          <h3>Secure & Reliable</h3>
+          <p>Your data is encrypted and backed up. 99.9% uptime guaranteed.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <h3>Team Collaboration</h3>
+          <p>Comment, share files, and work together in real time from anywhere.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📱</div>
+          <h3>Works on All Devices</h3>
+          <p>Fully responsive on desktop, tablet, and mobile. Work wherever you are.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <h2>About TechSoft</h2>
+        <p>TechSoft was founded in 2020 with a simple mission: make software that actually helps people work better — without the learning curve.</p>
+        <p>We serve over 10,000 teams across 50+ countries. Our platform is built to be fast, simple, and reliable, so your team can focus on what matters most.</p>
+        <a href="#" class="btn btn-blue">Read Our Story</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat-box">
+          <span class="stat-num">10K+</span>
+          <span class="stat-label">Happy Teams</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Countries</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">99.9%</span>
+          <span class="stat-label">Uptime</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">4.8 ★</span>
+          <span class="stat-label">User Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo footer-logo">🔷 TechSoft</div>
+        <p>Simple software for smart teams.</p>
+        <div class="social-links">
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Updates</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 TechSoft. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
